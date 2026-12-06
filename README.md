@@ -21,3 +21,8 @@ Line endings are deliberately not shown: when the cursor is at the end of a line
 ## Source
 
 https://github.com/zeithaste/cursorCharCode
+
+## Installation links
+
+* https://marketplace.visualstudio.com/items?itemName=zeithaste.cursorCharCode
+* https://open-vsx.org/extension/zeithaste/cursorCharCode
